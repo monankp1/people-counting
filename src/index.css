@@ -125,11 +125,13 @@ button:disabled {
 
 .quick {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 12px;
 }
 
+/* Three buttons on the first row, two wider ones on the second. */
 .quick button {
+  grid-column: span 2;
   min-height: clamp(72px, 13dvh, 104px);
   border-radius: 16px;
   background: var(--accent);
@@ -137,6 +139,10 @@ button:disabled {
   font-size: 2rem;
   font-weight: 700;
   transition: transform 80ms ease-out;
+}
+
+.quick button:nth-child(n + 4) {
+  grid-column: span 3;
 }
 
 .quick button:active {

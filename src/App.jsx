@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { addPeople, useLiveCount } from './liveCount.js'
 
-const QUICK_AMOUNTS = [1, 2, 3, 4, 5, 10]
+const QUICK_AMOUNTS = [1, 2, 3, 4, 5]
 const MAX_CUSTOM_DIGITS = 5
 
 function statusText(status, waiting) {
